@@ -91,14 +91,6 @@ Engineered and deployed the official web platform for **Dr. Ali Sherazi**, built
 - Strengthening core software engineering and system design principles
 - Delivering end-to-end client solutions through **MW Creations**
 
----
-
-### GitHub Metrics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=m-waleed-saeed&show_icons=true&theme=slateorange&hide_border=true&bg_color=0f172a&title_color=f8fafc&text_color=94a3b8&icon_color=38bdf8" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=m-waleed-saeed&layout=compact&theme=slateorange&hide_border=true&bg_color=0f172a&title_color=f8fafc&text_color=94a3b8" height="165" alt="Top Languages" />
-</p>
 
 ---
 
